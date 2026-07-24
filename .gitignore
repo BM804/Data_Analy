@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Power BI temp files
+*.pbix.bak
+~$*.pbix
+
+# Editors
+.vscode/
+.idea/
